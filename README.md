@@ -37,7 +37,7 @@ KEY INSIGHTS
 
 DASHBOARD
 .Interactive dashboard created using Power BI
-(Ecommerce_Dashboard.png.png)
+Dashboard
 
 FILES INCLUDED
 .E-commerce sales.ipynb
