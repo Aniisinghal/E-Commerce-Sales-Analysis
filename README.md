@@ -37,6 +37,7 @@ KEY INSIGHTS
 
 DASHBOARD
 .Interactive dashboard created using Power BI
+![Dashboard](Ecommerce_Dashboard.png.png)
 
 
 FILES INCLUDED
